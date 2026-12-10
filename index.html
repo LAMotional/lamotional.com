@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAMotional: car and appliance parts, shipped from Colorado Springs</title>
+<meta name="claude:search" content="Home page for LAMotional LLC, a small online seller of car and appliance parts in Colorado Springs. An orange parts banner, links to the eBay and Walmart stores, product categories, a marketplace status table, about and contact sections. Company website, brand page.">
+<meta name="description" content="LAMotional LLC sells car parts (wiper blades, sensors and relays, filters, spark and glow plugs) and appliance parts on eBay and Walmart, shipped from Colorado Springs, Colorado.">
+<link rel="canonical" href="https://lamotional.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LAMotional: car and appliance parts, shipped from Colorado Springs">
+<meta property="og:description" content="LAMotional LLC sells car parts (wiper blades, sensors and relays, filters, spark and glow plugs) and appliance parts on eBay and Walmart, shipped from Colorado Springs, Colorado.">
+<meta property="og:url" content="https://lamotional.com/">
+<meta property="og:image" content="https://lamotional.com/assets/img/banner-1536.jpg">
+<meta name="theme-color" content="#002244">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="assets/img/logo-round-96.png" alt="" width="46" height="46">LAMotional</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><details class="menu"><summary>Products</summary>
+        <ul>
+          <li><a href="/products/#wiper-blades">Wiper blades</a></li>
+          <li><a href="/products/#sensors-relays">Sensors and relays</a></li>
+          <li><a href="/products/#filters">Filters</a></li>
+          <li><a href="/products/#spark-glow-plugs">Spark and glow plugs</a></li>
+          <li><a href="/products/#horns-more">Horns and more</a></li>
+          <li class="sep"><a href="/products/#appliance-parts">Appliance parts</a></li>
+          <li class="all"><a href="/products/">All products</a></li>
+        </ul></details></li>
+        <li><a href="/#where">Where to buy</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a class="pp" href="/privacy/">Privacy policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+.banner img{width:100%;height:clamp(240px,38vw,560px);object-fit:cover;object-position:50% 48%;background:var(--orange)}
+@media (max-width:600px){.banner img{height:auto;aspect-ratio:3/2}}
+.cats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px}
+.cats a{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:18px;color:var(--ink);text-decoration:none}
+.cats img{width:104px;height:104px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--orange)}
+.cats b{display:block;font-size:19px;font-weight:800;line-height:1.25}
+.cats span span{display:block;color:var(--muted);font-size:15px;line-height:1.45;margin-top:4px}
+.cats a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em}
+.cats-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:36px}
+.cats-head p{color:var(--muted);margin:10px 0 0;max-width:52ch}
+@media (max-width:900px){
+  .cats{grid-template-columns:minmax(0,1fr);gap:0}
+  .cats li+li{border-top:1px solid var(--line)}
+  .cats a{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:14px 0}
+  .cats img{width:72px;height:72px;box-shadow:0 0 0 3px var(--orange)}
+}
+table.channels{width:100%;border-collapse:collapse;font-size:16px}
+.channels th{text-align:left;font-weight:600;font-size:15px;color:var(--muted);padding:0 16px 10px 0;border-bottom:2px solid var(--ink)}
+.channels td{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.channels td:first-child{font-weight:800;font-size:18px;white-space:nowrap}
+.channels td:last-child{white-space:nowrap;padding-right:0}
+.st{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.st::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid var(--orange);flex:none}
+.st.open::before{background:var(--orange)}
+.st.planned::before{border-style:dashed}
+.channels .go{display:block;font-size:15px;margin-top:4px;font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,4vw,48px)}
+.pair h3{margin-bottom:8px}
+.pair p,.prose p{max-width:62ch}
+.prose p:last-child,.pair p:last-child{margin-bottom:0}
+@media (max-width:600px){
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .stack thead{display:none}
+  .stack tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name st" "desc desc";gap:4px 12px;padding-block:14px;border-bottom:1px solid var(--line)}
+  .stack td{border:0;padding:0}
+  .stack td:nth-child(1){grid-area:name}.stack td:nth-child(2){grid-area:desc}.stack td:nth-child(3){grid-area:st;align-self:center}
+}
+</style>
+<picture class="banner">
+  <source type="image/webp" srcset="assets/img/banner-900.webp 900w, assets/img/banner-1536.webp 1536w" sizes="100vw">
+  <img src="assets/img/banner-1536.jpg" srcset="assets/img/banner-900.jpg 900w, assets/img/banner-1536.jpg 1536w" sizes="100vw" width="1536" height="1024" alt="LAMotional: car parts laid out on an orange background">
+</picture>
+
+<main id="main">
+<section class="oband">
+  <div class="wrap">
+    <h1>Car and appliance parts, shipped from Colorado Springs.</h1>
+    <p class="sub">Wiper blades, sensors and relays, filters, spark and glow plugs, and parts for dishwashers, washers and dryers. Shop with us on eBay and Walmart, with Temu and Amazon on the way.</p>
+    <div class="cta">
+      <a class="btn" href="https://www.ebay.com/usr/lamotional">Shop on eBay</a>
+      <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="cats-h">
+  <div class="wrap">
+    <div class="cats-head">
+      <div>
+        <h2 id="cats-h">Shop by category</h2>
+        <p>Pick a category to see what we stock and what to check before you order.</p>
+      </div>
+      <a class="btn ghost" href="/products/">All products</a>
+    </div>
+    <ul class="cats">
+      <li><a href="/products/#wiper-blades">
+        <img src="assets/img/cat-wipers.jpg" alt="" width="120" height="120" loading="lazy">
+        <span><b>Wiper blades</b><span>Front blade sets and rear blades, 9 to 15 inches</span></span></a></li>
+      <li><a href="/products/#sensors-relays">
+        <img src="assets/img/cat-relays.jpg" alt="" width="120" height="120" loading="lazy">
+        <span><b>Sensors and relays</b><span>Pressure, position and speed sensors, 12 V relays</span></span></a></li>
+      <li><a href="/products/#filters">
+        <img src="assets/img/cat-filters.jpg" alt="" width="120" height="120" loading="lazy">
+        <span><b>Filters</b><span>Oil and air filters</span></span></a></li>
+      <li><a href="/products/#spark-glow-plugs">
+        <img src="assets/img/cat-plugs.jpg" alt="" width="120" height="120" loading="lazy">
+        <span><b>Spark and glow plugs</b><span>Spark plugs for cars and small engines, diesel glow plugs</span></span></a></li>
+      <li><a href="/products/#horns-more">
+        <img src="assets/img/logo-round-192.png" alt="" width="120" height="120" loading="lazy">
+        <span><b>Horns and more</b><span>12 V disc horn sets, with more parts on the way</span></span></a></li>
+      <li><a href="/products/#appliance-parts">
+        <img src="assets/img/cat-appliance.jpg" alt="" width="120" height="120" loading="lazy">
+        <span><b>Appliance parts</b><span>Dishwasher, washing machine and dryer parts</span></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="where" aria-labelledby="where-h">
+  <div class="wrap split">
+    <div class="lead">
+      <h2 id="where-h">Where to buy</h2>
+      <p>We sell through the big marketplaces, so you check out with an account you already have and their buyer protection applies.</p>
+    </div>
+    <table class="channels stack">
+      <thead><tr><th scope="col">Marketplace</th><th scope="col">What to expect</th><th scope="col">Status</th></tr></thead>
+      <tbody>
+        <tr><td>eBay</td><td>Our store is called lamotional. Orders ship from Colorado Springs.<a class="go" href="https://www.ebay.com/usr/lamotional">Visit our eBay store</a></td><td><span class="st open">Open</span></td></tr>
+        <tr><td>Walmart</td><td>Many of our items ship from Walmart's own fulfillment centers.<a class="go" href="https://www.walmart.com/seller/102801909">Visit our Walmart store</a></td><td><span class="st open">Open</span></td></tr>
+        <tr><td>Temu</td><td>We're launching with a first set of products.</td><td><span class="st">Coming soon</span></td></tr>
+        <tr><td>Amazon</td><td>Next on our list.</td><td><span class="st planned">Planned</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="about-h">
+  <div class="wrap split">
+    <div class="lead"><h2 id="about-h">About us</h2></div>
+    <div class="prose">
+      <!-- Figures as of December 2026; update when they change -->
+      <p>LAMotional LLC is a small online parts business in Colorado Springs, Colorado. We opened at the start of 2026 and have sold about 800 items since.</p>
+      <p>Walmart buyers rate us 4.69 out of 5, and we have no negative or neutral feedback on eBay. We pack orders ourselves in Colorado Springs, and many Walmart orders ship straight from Walmart's fulfillment centers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact" aria-labelledby="contact-h">
+  <div class="wrap split">
+    <div class="lead"><h2 id="contact-h">Contact</h2></div>
+    <div class="pair">
+      <div>
+        <h3>About an order</h3>
+        <p>Message us through the marketplace where you placed the order. Your order details are there, and that's where we reply fastest.</p>
+      </div>
+      <div>
+        <h3>Anything else</h3>
+        <p>Suppliers, wholesale and other business questions: <a href="mailto:info@lamotional.com">info@lamotional.com</a></p>
+        <p>LAMotional LLC<br>Colorado Springs, Colorado</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="links">
+      <a href="/products/">Products</a>
+      <a href="/#where">Where to buy</a>
+      <a href="/privacy/">Privacy policy</a>
+      <a href="mailto:info@lamotional.com">info@lamotional.com</a>
+    </div>
+    <p class="fine">© 2026 LAMotional LLC, Colorado Springs, Colorado.</p>
+    <p class="fine">eBay, Walmart, Temu, Amazon and the product brands named on this site are trademarks of their owners. LAMotional is an independent seller and is not affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
