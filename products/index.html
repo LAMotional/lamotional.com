@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products: LAMotional</title>
+<meta name="claude:search" content="Products page for LAMotional LLC with one tab per category: wiper blades, sensors and relays, filters, spark and glow plugs, horns and more, appliance parts. Each tab lists what is stocked, what to check before ordering, and links to the marketplace stores. Product catalog, category tabs.">
+<meta name="description" content="Wiper blades, sensors and relays, filters, spark and glow plugs, horns and appliance parts from LAMotional LLC, sold on eBay and Walmart.">
+<link rel="canonical" href="https://lamotional.com/products/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Products: LAMotional">
+<meta property="og:description" content="Wiper blades, sensors and relays, filters, spark and glow plugs, horns and appliance parts from LAMotional LLC, sold on eBay and Walmart.">
+<meta property="og:url" content="https://lamotional.com/products/">
+<meta property="og:image" content="https://lamotional.com/assets/img/banner-1536.jpg">
+<meta name="theme-color" content="#002244">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/figtree-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="../assets/img/logo-round-96.png" alt="" width="46" height="46">LAMotional</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="/">Home</a></li>
+        <li><details class="menu"><summary aria-current="page">Products</summary>
+        <ul>
+          <li><a href="/products/#wiper-blades">Wiper blades</a></li>
+          <li><a href="/products/#sensors-relays">Sensors and relays</a></li>
+          <li><a href="/products/#filters">Filters</a></li>
+          <li><a href="/products/#spark-glow-plugs">Spark and glow plugs</a></li>
+          <li><a href="/products/#horns-more">Horns and more</a></li>
+          <li class="sep"><a href="/products/#appliance-parts">Appliance parts</a></li>
+          <li class="all"><a href="/products/">All products</a></li>
+        </ul></details></li>
+        <li><a href="/#where">Where to buy</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a class="pp" href="/privacy/">Privacy policy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:28px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.tabs [role=tab]{flex:none;font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:9px 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.tabs [role=tab]:hover{background:color-mix(in srgb,var(--orange) 18%,transparent)}
+.tabs #t-appliance-parts{margin-left:14px}
+.tabs [role=tab][aria-selected=true]{background:var(--ink);color:var(--bg)}
+html:not(.js) .tabs{display:none}
+.panel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px clamp(32px,6vw,96px);align-items:start}
+html:not(.js) .panel+.panel{margin-top:56px;padding-top:56px;border-top:1px solid var(--line)}
+.panel[hidden]{display:none}
+.panel h2{margin-bottom:10px}
+.pintro{font-size:19px;color:var(--muted);max-width:52ch}
+.types{margin:0 0 24px;padding:0;list-style:none;max-width:60ch}
+.types li{padding:12px 0 12px 26px;border-top:1px solid var(--line);position:relative}
+.types li:last-child{border-bottom:1px solid var(--line)}
+.types li::before{content:"";position:absolute;left:2px;top:21px;width:10px;height:10px;border-radius:50%;background:var(--orange)}
+.ptext h3{font-size:18px;margin:6px 0 6px}
+.ptext p{max-width:60ch}
+.pimg{width:100%;max-width:400px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 8px var(--orange);justify-self:center;margin-top:8px}
+.ask{border:2px solid var(--ink);border-radius:16px;padding:24px 26px 10px}
+.plist{grid-column:1/-1;border-top:2px solid var(--ink);padding-top:28px;margin-top:8px}
+.plh{font-size:24px;margin-bottom:4px}
+.plist h4{font-size:17px;font-weight:600;color:var(--muted);margin:22px 0 10px}
+.parts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.parts li{border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:14px 0}
+.parts img{width:96px;height:96px;flex:none;object-fit:contain;background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+.pt{flex:1;display:grid;gap:2px}
+.pt b{font-size:17px;font-weight:600;line-height:1.3}
+.pt span{font-size:15px;color:var(--muted)}
+.pt .pno{font-size:14px;font-variant-numeric:tabular-nums}
+.parts .go{flex:none;display:grid;gap:4px;justify-items:end;font-weight:600;font-size:15px}
+.parts .go a{padding:4px 0}
+@media (max-width:800px){.parts{grid-template-columns:minmax(0,1fr)}.parts li{flex-wrap:wrap}.parts img{width:72px;height:72px}.pt{min-width:60%}.parts .go{flex-basis:100%;display:flex;gap:4px 20px;justify-items:start;padding-left:0}}
+.ask h3{font-size:22px;margin-bottom:8px}
+.ask .btn{font-size:16px}
+@media (max-width:800px){
+  .panel{grid-template-columns:minmax(0,1fr)}
+  .pimg{max-width:220px;order:-1;justify-self:start;box-shadow:0 0 0 6px var(--orange)}
+}
+</style>
+<main id="main">
+<section class="oband">
+  <div class="wrap">
+    <h1>Products</h1>
+    <p class="sub">What we stock, by category. You buy through our eBay and Walmart stores, where each listing shows the details, price and stock.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Product categories">
+      <button type="button" role="tab" id="t-wiper-blades" aria-controls="wiper-blades" aria-selected="true">Wiper blades</button>
+      <button type="button" role="tab" id="t-sensors-relays" aria-controls="sensors-relays" aria-selected="false" tabindex="-1">Sensors and relays</button>
+      <button type="button" role="tab" id="t-filters" aria-controls="filters" aria-selected="false" tabindex="-1">Filters</button>
+      <button type="button" role="tab" id="t-spark-glow-plugs" aria-controls="spark-glow-plugs" aria-selected="false" tabindex="-1">Spark and glow plugs</button>
+      <button type="button" role="tab" id="t-horns-more" aria-controls="horns-more" aria-selected="false" tabindex="-1">Horns and more</button>
+      <button type="button" role="tab" id="t-appliance-parts" aria-controls="appliance-parts" aria-selected="false" tabindex="-1">Appliance parts</button>
+    </div>
+    <section class="panel" role="tabpanel" id="wiper-blades" aria-labelledby="t-wiper-blades">
+      <div class="ptext">
+        <h2>Wiper blades</h2>
+        <p class="pintro">Front and rear wiper blades for a wide range of cars.</p>
+        <ul class="types">
+          <li>Front blade sets: flat (beam) blades sold as a driver and passenger pair</li>
+          <li>Rear blades: single blades from 9 to 15 inches</li>
+        </ul>
+        <h3>Before you order</h3>
+        <p>Check the fitment details on the listing for your make, model and year, or measure your old blades. Front blades are often a different length on each side.</p>
+        <div class="cta">
+          <a class="btn" href="https://www.ebay.com/sch/i.html?_ssn=lamotional&_nkw=wiper+blade">Shop wiper blades on eBay</a>
+          <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+        </div>
+      </div>
+      <img class="pimg" src="../assets/img/cat-wipers.jpg" alt="" width="480" height="480" loading="lazy">
+      <div class="plist">
+        <h3 class="plh">Products we sell</h3>
+        <h4>Front blade sets (driver and passenger)</h4>
+        <ul class="parts">
+          <li><img src="../assets/img/products/a843s.jpg" alt="Bosch AeroTwin front wiper blade set, 22 in and 22 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 22 in and 22 in</b><span>Set of 2</span><span class="pno">Part no. A843S (3397009843)</span></span><span class="go"><a href="https://www.ebay.com/itm/398338391413">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a398s.jpg" alt="Bosch AeroTwin front wiper blade set, 24 in and 18 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 24 in and 18 in</b><span>Set of 2</span><span class="pno">Part no. A398S (3397014398)</span></span><span class="go"><a href="https://www.ebay.com/itm/398343820384">View on eBay</a><a href="https://www.walmart.com/ip/Bosch-3397014398-Oe-Style-Windshield-Wiper-Blade-Set/223661985">View on Walmart</a></span></li>
+          <li><img src="../assets/img/products/a204s.jpg" alt="Bosch AeroTwin front wiper blade set, 24 in and 19 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 24 in and 19 in</b><span>Set of 2</span><span class="pno">Part no. A204S (3397014204)</span></span><span class="go"><a href="https://www.ebay.com/itm/397752055052">View on eBay</a><a href="https://www.walmart.com/ip/Bosch-3397014204-Hybrid-Windshield-Wiper-Blade-24/667050967">View on Walmart</a></span></li>
+          <li><img src="../assets/img/products/a315s.jpg" alt="Bosch AeroTwin front wiper blade set, 24 in and 20 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 24 in and 20 in</b><span>Set of 2</span><span class="pno">Part no. A315S (3397014315)</span></span><span class="go"><a href="https://www.ebay.com/itm/397752082026">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a242s.jpg" alt="Bosch AeroTwin front wiper blade set, 24 in and 22 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 24 in and 22 in</b><span>Set of 2</span><span class="pno">Part no. A242S (3397014242)</span></span><span class="go"><a href="https://www.ebay.com/itm/398343821464">View on eBay</a><a href="https://www.walmart.com/ip/Bosch-3397014242-Windshield-Wiper-Blade-Set/720353129">View on Walmart</a></span></li>
+          <li><img src="../assets/img/products/a053s.jpg" alt="Bosch AeroTwin front wiper blade set, 24 in and 24 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 24 in and 24 in</b><span>Set of 2</span><span class="pno">Part no. A053S (3397009053)</span></span><span class="go"><a href="https://www.ebay.com/itm/920061876560">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a206s.jpg" alt="Bosch AeroTwin front wiper blade set, 26 in and 19 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 26 in and 19 in</b><span>Set of 2</span><span class="pno">Part no. A206S (3397014206)</span></span><span class="go"><a href="https://www.ebay.com/itm/920061835995">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a322s.jpg" alt="Bosch AeroTwin front wiper blade set, 26 in and 20 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 26 in and 20 in</b><span>Set of 2</span><span class="pno">Part no. A322S (3397014422)</span></span><span class="go"><a href="https://www.ebay.com/itm/397752054466">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a179s.jpg" alt="Bosch AeroTwin front wiper blade set, 28 in and 18 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch AeroTwin front wiper blade set, 28 in and 18 in</b><span>Set of 2</span><span class="pno">Part no. A179S (3397014179)</span></span><span class="go"><a href="https://www.ebay.com/itm/398347854736">View on eBay</a><a href="https://www.walmart.com/ip/Bosch-28in-and-18in-Beam-Wiper-Blade-Set-3397014179/327071114">View on Walmart</a></span></li>
+        </ul>
+        <h4>Rear blades</h4>
+        <ul class="parts">
+          <li><img src="../assets/img/products/h230.jpg" alt="Bosch rear wiper blade, 9 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 9 in</b><span>Single blade</span><span class="pno">Part no. H230 (3397004560)</span></span><span class="go"><a href="https://www.ebay.com/itm/920058681698">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a281h.jpg" alt="Bosch rear wiper blade, 11 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 11 in</b><span>Single blade</span><span class="pno">Part no. A281H (3397008045)</span></span><span class="go"><a href="https://www.ebay.com/itm/920036961163">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h840.jpg" alt="Bosch rear wiper blade, 11 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 11 in</b><span>Single blade</span><span class="pno">Part no. H840 (3397004802)</span></span><span class="go"><a href="https://www.ebay.com/itm/920048674776">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h275.jpg" alt="Bosch rear wiper blade, 11 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 11 in</b><span>Single blade</span><span class="pno">Part no. H275 (3397015302)</span></span><span class="go"><a href="https://www.ebay.com/itm/398338358113">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h301.jpg" alt="Bosch rear wiper blade, 12 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 12 in</b><span>Single blade</span><span class="pno">Part no. H301 (3397004629)</span></span><span class="go"><a href="https://www.ebay.com/itm/920040318776">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h304.jpg" alt="Bosch rear wiper blade, 12 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 12 in</b><span>Single blade</span><span class="pno">Part no. H304 (3397004990)</span></span><span class="go"><a href="https://www.ebay.com/itm/920058615909">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h307.jpg" alt="Bosch rear wiper blade, 12 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 12 in</b><span>Single blade</span><span class="pno">Part no. H307 (3397011429)</span></span><span class="go"><a href="https://www.ebay.com/itm/920058599388">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h326.jpg" alt="Bosch rear wiper blade, 13 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 13 in</b><span>Single blade</span><span class="pno">Part no. H326 (3397015107)</span></span><span class="go"><a href="https://www.ebay.com/itm/920048535446">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a351h.jpg" alt="Bosch rear wiper blade, 14 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 14 in</b><span>Single blade</span><span class="pno">Part no. A351H (3397008192)</span></span><span class="go"><a href="https://www.ebay.com/itm/920058634079">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h352.jpg" alt="Bosch rear wiper blade, 14 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 14 in</b><span>Single blade</span><span class="pno">Part no. H352 (3397011430)</span></span><span class="go"><a href="https://www.ebay.com/itm/397752076743">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/h354.jpg" alt="Bosch rear wiper blade, 14 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 14 in</b><span>Single blade</span><span class="pno">Part no. H354 (3397011433)</span></span><span class="go"><a href="https://www.ebay.com/itm/397752078696">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/a383h.jpg" alt="Bosch rear wiper blade, 15 in" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch rear wiper blade, 15 in</b><span>Single blade</span><span class="pno">Part no. A383H (3397016087)</span></span><span class="go"><a href="https://www.ebay.com/itm/920058649279">View on eBay</a><a href="https://www.walmart.com/ip/Bosch-A383H-Oe-Style-Windshield-Wiper-Blade/438427615">View on Walmart</a></span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel" role="tabpanel" id="sensors-relays" aria-labelledby="t-sensors-relays">
+      <div class="ptext">
+        <h2>Sensors and relays</h2>
+        <p class="pintro">Replacement sensors, relays and valves for engine and electrical systems.</p>
+        <ul class="types">
+          <li>Manifold absolute pressure (MAP) and boost pressure sensors</li>
+          <li>Fuel pressure sensors</li>
+          <li>Throttle position and speed sensors</li>
+          <li>12-volt relays: power relays and changeover mini and micro relays</li>
+          <li>Vapor canister purge valves</li>
+        </ul>
+        <h3>Before you order</h3>
+        <p>Match the part number printed on your old part to the part number in the listing.</p>
+        <div class="cta">
+          <a class="btn" href="https://www.ebay.com/sch/i.html?_ssn=lamotional&_nkw=%28sensor%2Crelay%2Cvalve%29">Shop sensors and relays on eBay</a>
+          <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+        </div>
+      </div>
+      <img class="pimg" src="../assets/img/cat-relays.jpg" alt="" width="480" height="480" loading="lazy">
+      <div class="plist">
+        <h3 class="plh">Products we sell</h3>
+        <h4>Sensors</h4>
+        <ul class="parts">
+          <li><img src="../assets/img/products/0261230234.jpg" alt="Bosch manifold absolute pressure (MAP) sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch manifold absolute pressure (MAP) sensor</b><span>Turbo boost pressure and temperature</span><span class="pno">Part no. 0261230234</span></span><span class="go"><a href="https://www.walmart.com/ip/Bosch-Turbocharger-Boost-Pressure-Temperature-Sensor-Automotive-Specialty-Parts/579056539">View on Walmart</a></span></li>
+          <li><img src="../assets/img/products/0261230253.jpg" alt="Bosch manifold absolute pressure (MAP) sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch manifold absolute pressure (MAP) sensor</b><span>Engine intake pressure</span><span class="pno">Part no. 0261230253</span></span><span class="go"><a href="https://www.ebay.com/itm/398407981996">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0261230262.jpg" alt="Bosch manifold absolute pressure (MAP) sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch manifold absolute pressure (MAP) sensor</b><span>Engine intake pressure</span><span class="pno">Part no. 0261230262</span></span><span class="go"><a href="https://www.ebay.com/itm/920084604862">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0281006028.jpg" alt="Bosch manifold absolute pressure (MAP) sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch manifold absolute pressure (MAP) sensor</b><span>Engine intake pressure</span><span class="pno">Part no. 0281006028</span></span><span class="go"><a href="https://www.ebay.com/itm/398343814711">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0261230110.jpg" alt="Bosch fuel pressure sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch fuel pressure sensor</b><span>Fuel system</span><span class="pno">Part no. 0261230110</span></span><span class="go"><a href="https://www.ebay.com/itm/920084564468">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0261545071.jpg" alt="Bosch fuel pressure sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch fuel pressure sensor</b><span>Fuel system</span><span class="pno">Part no. 0261545071</span></span><span class="go"><a href="https://www.ebay.com/itm/920065559310">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0280122001.jpg" alt="Bosch throttle position sensor" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch throttle position sensor</b><span>Fuel injection system</span><span class="pno">Part no. 0280122001</span></span><span class="go"><a href="https://www.ebay.com/itm/920084679161">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0986594561.jpg" alt="Bosch ABS wheel speed sensor, rear left" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch ABS wheel speed sensor, rear left</b><span>Anti-lock braking system</span><span class="pno">Part no. 0986594561</span></span><span class="go"><a href="https://www.ebay.com/itm/398407939942">View on eBay</a></span></li>
+        </ul>
+        <h4>Relays</h4>
+        <ul class="parts">
+          <li><img src="../assets/img/products/0332209150.jpg" alt="Bosch changeover mini relay" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch changeover mini relay</b><span>5 pins, 12 V, 20/30 A, single</span><span class="pno">Part no. 0332209150</span></span><span class="go"><a href="https://www.ebay.com/itm/398407995675">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0332201107.jpg" alt="Bosch multi-purpose changeover relay" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch multi-purpose changeover relay</b><span>5 pins, 12 V</span><span class="pno">Part no. 0332201107</span></span><span class="go"><a href="https://www.ebay.com/itm/398407990378">View on eBay</a></span></li>
+        </ul>
+        <h4>Valves</h4>
+        <ul class="parts">
+          <li><img src="../assets/img/products/0280142353.jpg" alt="Bosch vapor canister purge valve" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch vapor canister purge valve</b><span>Evaporative emissions system</span><span class="pno">Part no. 0280142353</span></span><span class="go"><a href="https://www.walmart.com/ip/Vapor-Canister-Purge-Valve-Fits-select-2000-2005-VOLKSWAGEN-JETTA-2000-2005-VOLKSWAGEN-NEW-BEETLE/215191982">View on Walmart</a></span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel" role="tabpanel" id="filters" aria-labelledby="t-filters">
+      <div class="ptext">
+        <h2>Filters</h2>
+        <p class="pintro">Filters for routine engine service.</p>
+        <ul class="types">
+          <li>Oil filters</li>
+          <li>Air filters</li>
+        </ul>
+        <h3>Before you order</h3>
+        <p>Match by part number, or by your vehicle&#x27;s make, model and engine.</p>
+        <div class="cta">
+          <a class="btn" href="https://www.ebay.com/sch/i.html?_ssn=lamotional&_nkw=filter">Shop filters on eBay</a>
+          <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+        </div>
+      </div>
+      <img class="pimg" src="../assets/img/cat-filters.jpg" alt="" width="480" height="480" loading="lazy">
+      <div class="plist">
+        <h3 class="plh">Products we sell</h3>
+        <ul class="parts">
+          <li><img src="../assets/img/products/c-30-005.jpg" alt="MANN-FILTER air filter" width="96" height="96" loading="lazy"><span class="pt"><b>MANN-FILTER air filter</b><span>Engine air intake</span><span class="pno">Part no. C 30 005</span></span><span class="go"><a href="https://www.ebay.com/itm/920076610631">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/hu-719-7-x.jpg" alt="MANN-FILTER oil filter cartridge" width="96" height="96" loading="lazy"><span class="pt"><b>MANN-FILTER oil filter cartridge</b><span>Engine oil</span><span class="pno">Part no. HU 719/7 x</span></span><span class="go"><a href="https://www.ebay.com/itm/398343815608">View on eBay</a><a href="https://www.walmart.com/ip/MANN-FILTER-HU-719-7-X-Motor-Oil-Filter/172829575">View on Walmart</a></span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel" role="tabpanel" id="spark-glow-plugs" aria-labelledby="t-spark-glow-plugs">
+      <div class="ptext">
+        <h2>Spark and glow plugs</h2>
+        <p class="pintro">Ignition parts for gasoline and diesel engines.</p>
+        <ul class="types">
+          <li>Spark plugs for cars and for small engines</li>
+          <li>Glow plugs for diesel engines, sold singly and in sets of four</li>
+        </ul>
+        <h3>Before you order</h3>
+        <p>Match the code printed on your old plug, or check the fitment details on the listing.</p>
+        <div class="cta">
+          <a class="btn" href="https://www.ebay.com/sch/i.html?_ssn=lamotional&_nkw=plug">Shop spark and glow plugs on eBay</a>
+          <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+        </div>
+      </div>
+      <img class="pimg" src="../assets/img/cat-plugs.jpg" alt="" width="480" height="480" loading="lazy">
+      <div class="plist">
+        <h3 class="plh">Products we sell</h3>
+        <ul class="parts">
+          <li><img src="../assets/img/products/wsr6f.jpg" alt="Bosch Super spark plug for chainsaws and small engines" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch Super spark plug for chainsaws and small engines</b><span>Single plug</span><span class="pno">Part no. WSR6F (7547)</span></span><span class="go"><a href="https://www.ebay.com/itm/398343818755">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/usr7ac.jpg" alt="Bosch spark plug for garden tools, copper core" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch spark plug for garden tools, copper core</b><span>Single plug</span><span class="pno">Part no. USR7AC</span></span><span class="go"><a href="https://www.ebay.com/itm/398418234930">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0250403008.jpg" alt="Bosch diesel glow plug" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch diesel glow plug</b><span>Single plug</span><span class="pno">Part no. 0250403008 (80050)</span></span><span class="go"><a href="https://www.ebay.com/itm/398418236684">View on eBay</a></span></li>
+          <li><img src="../assets/img/products/0250202022.jpg" alt="Bosch diesel glow plug set" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch diesel glow plug set</b><span>Set of 4</span><span class="pno">Part no. 0250202022</span></span><span class="go"><a href="https://www.walmart.com/ip/Set-of-4-Volkswagen-Diesel-Glow-Plug-Bosch/169408670">View on Walmart</a></span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel" role="tabpanel" id="horns-more" aria-labelledby="t-horns-more">
+      <div class="ptext">
+        <h2>Horns and more</h2>
+        <p class="pintro">Other parts we stock, and the place new lines will appear first.</p>
+        <ul class="types">
+          <li>12-volt disc horn sets</li>
+          <li>More parts are on the way</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="https://www.ebay.com/sch/i.html?_ssn=lamotional&_nkw=horn">Shop horns and more on eBay</a>
+          <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+        </div>
+      </div>
+      <aside class="ask">
+        <h3>Can't find a part?</h3>
+        <p>Email us the part number or your vehicle's make, model and year, and we'll check whether we can source it.</p>
+        <p><a class="btn" href="mailto:info@lamotional.com?subject=Part%20request">Email info@lamotional.com</a></p>
+      </aside>
+      <div class="plist">
+        <h3 class="plh">Products we sell</h3>
+        <ul class="parts">
+          <li><img src="../assets/img/products/fc9.jpg" alt="Bosch FC9 disc horn set" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch FC9 disc horn set</b><span>12 V horn set</span><span class="pno">Part no. FC9 (0986AH0203)</span></span><span class="go"><a href="https://www.ebay.com/itm/398347853974">View on eBay</a></span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="panel" role="tabpanel" id="appliance-parts" aria-labelledby="t-appliance-parts">
+      <div class="ptext">
+        <h2>Appliance parts</h2>
+        <p class="pintro">Replacement parts for dishwashers, washing machines and dryers.</p>
+        <ul class="types">
+          <li>Dishwasher cutlery baskets</li>
+          <li>Dishwasher detergent dispenser covers</li>
+          <li>Dishwasher spray arm parts</li>
+          <li>Drain hoses for washing machines and dryers</li>
+          <li>Dryer filters</li>
+        </ul>
+        <h3>Before you order</h3>
+        <p>Find the model number on your appliance&#x27;s rating plate, usually on the edge of the door or just inside it, and match it, or the part number on your old part, to the listing.</p>
+        <div class="cta">
+          <a class="btn" href="https://www.ebay.com/sch/i.html?_ssn=lamotional&_nkw=%28dishwasher%2Cdryer%2Cwasher%29">Shop appliance parts on eBay</a>
+          <a class="btn ghost" href="https://www.walmart.com/seller/102801909">Shop on Walmart</a>
+        </div>
+      </div>
+      <img class="pimg" src="../assets/img/cat-appliance.jpg" alt="" width="480" height="480" loading="lazy">
+      <div class="plist">
+        <h3 class="plh">Products we sell</h3>
+        <ul class="parts">
+          <li><img src="../assets/img/products/12013784.jpg" alt="Bosch dryer outlet (drain) hose" width="96" height="96" loading="lazy"><span class="pt"><b>Bosch dryer outlet (drain) hose</b><span>Genuine replacement part</span><span class="pno">Part no. 12013784</span></span><span class="go"><a href="https://www.walmart.com/ip/BOSCH-12013784-OUTLET-HOSE-GENUINE-OEM-PART/1934890535">View on Walmart</a></span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="links">
+      <a href="/products/">Products</a>
+      <a href="/#where">Where to buy</a>
+      <a href="/privacy/">Privacy policy</a>
+      <a href="mailto:info@lamotional.com">info@lamotional.com</a>
+    </div>
+    <p class="fine">© 2026 LAMotional LLC, Colorado Springs, Colorado.</p>
+    <p class="fine">eBay, Walmart, Temu, Amazon and the product brands named on this site are trademarks of their owners. LAMotional is an independent seller and is not affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

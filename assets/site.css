@@ -1,0 +1,98 @@
+/*
+  VOICE   plain, trustworthy, small-business direct
+  IDEA    the eBay storefront brought home: the orange parts banner, round logo, black hardware
+  PICTURE LAMotional's own banner on top; circular crops of it for each product category
+  COLOUR  brand orange #fa8112 (dominant), white (support), Broncos navy #002244 (accent, header, text)
+  TYPE    Figtree (geometric, like the logo lettering), self-hosted; LAYOUT strict left edge, 1240px max
+*/
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-800-normal.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+
+:root{
+  color-scheme:light dark;
+  --orange:#fa8112; --on-orange:#002244; --black:#002244;
+  --bg:#ffffff; --ink:#002244; --muted:#4a5b72; --line:#dfe4ea;
+  --link:#b34f00; --btn:#002244; --btn-ink:#ffffff;
+  --wrap:1240px; --pad:max(5vw,16px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#0b1a2e; --ink:#eef2f7; --muted:#aebbcc; --line:#22344d; --link:#ffa34d; --btn:#eef2f7; --btn-ink:#002244;
+}}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1a2e;--ink:#eef2f7;--muted:#aebbcc;--line:#22344d;--link:#ffa34d;--btn:#eef2f7;--btn-ink:#002244}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-weight:800;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(34px,4.4vw,52px)}
+h2{font-size:clamp(28px,3.2vw,36px)}
+h3{font-size:20px;line-height:1.25;letter-spacing:0}
+p{margin:0 0 1em}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#002244;padding:10px 14px;z-index:30}
+.skip:focus{left:12px;top:12px}
+
+/* Header: black bar, round logo, Products menu, dedicated Privacy policy button */
+.top{position:relative;z-index:20;background:var(--black);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;min-height:72px;padding-block:10px}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:24px;display:inline-flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:50%}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;margin:0;padding:0;list-style:none}
+.nav a,.menu summary{color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:10px 0;border-bottom:2px solid transparent;cursor:pointer}
+.nav a:hover,.nav a[aria-current=page],.menu summary:hover,.menu[open] summary{border-bottom-color:var(--orange)}
+.nav a.pp{border:2px solid var(--orange);border-radius:999px;padding:7px 16px;color:#fff}
+.nav a.pp:hover,.nav a.pp[aria-current=page]{background:var(--orange);color:var(--on-orange)}
+.top :focus-visible{outline-color:var(--orange)}
+.menu{position:relative}
+.menu summary{list-style:none;display:inline-flex;align-items:center;gap:8px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.menu[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.menu ul{position:absolute;left:-14px;top:calc(100% + 6px);width:max-content;min-width:230px;max-width:86vw;margin:0;padding:8px;list-style:none;background:#fff;border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.28);border-top:4px solid var(--orange)}
+.menu ul a{display:block;color:#002244;padding:10px 12px;border:0;border-radius:6px;font-weight:600}
+.menu ul a:hover{background:#fff1e3}
+.menu ul li.sep{border-top:1px solid #dfe4ea;margin-top:6px;padding-top:6px}
+.menu ul li.all{border-top:1px solid #dfe4ea;margin-top:6px;padding-top:6px}
+
+/* Orange band (intro on home, title band on inner pages) */
+.oband{background:var(--orange);color:var(--on-orange)}
+.oband a:not(.btn){color:var(--on-orange)}
+.oband :focus-visible{outline-color:#002244}
+.oband .wrap{padding-block:clamp(32px,5vw,60px)}
+.oband p.sub{font-size:clamp(18px,1.6vw,20px);line-height:1.5;max-width:52ch;margin:16px 0 0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid var(--btn);background:var(--btn);color:var(--btn-ink)}
+.btn:hover{text-decoration:none;filter:brightness(1.15)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.oband .btn{--btn:#002244;--btn-ink:#fff}
+.oband .btn.ghost{color:#002244}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* Sections */
+.band{padding:clamp(44px,6vw,88px) 0}
+.band+.band{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:20px clamp(32px,5vw,72px);align-items:start}
+.split .lead p{color:var(--muted);margin-top:14px;max-width:34ch}
+@media (max-width:800px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* Footer: brand orange to the end */
+.foot{background:var(--orange);color:#002244;font-size:15px;padding:36px 0 44px}
+.foot .wrap{display:grid;gap:14px}
+.foot a{color:#002244}
+.foot :focus-visible{outline-color:#002244}
+.foot .links{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600}
+.foot .fine{max-width:80ch;margin:0}
+
+@media (max-width:600px){
+  .top .wrap{gap:4px 20px}
+  .nav{gap:2px 18px}
+  .cta .btn{flex:1 1 100%}
+}
